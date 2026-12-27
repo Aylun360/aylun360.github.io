@@ -1,0 +1,40 @@
+<!doctype html>
+
+<html lang= "fr">
+    <head>
+	<meta charset="utf-8" />
+	<title> Ma première page web </title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+	<header>
+	  <h1> Samuel BARRY MOUSSA </h1>
+	  
+         <iframe frameborder="0" src="/home/samuel/Bureau/pico-8/jeux pico_8/adventure/adventure.html" allowfullscreen="" width="330" height="350"></iframe>	  
+	  <nav> 
+	  
+	     <div>
+	     <ul>
+	       <li> <a href="index.html" class="current">Accueil</a> </li>
+               <li> <a href="projet.html" class="current"> Mes projets </a></li>
+               <li> <a href="portfolio.html" class="current"> Mon portfolio </a></li>
+               <li> <a href="lien.html" class="current"> Mes liens </a> </li>
+	     </ul>
+	     </div>
+	  </nav>
+	  
+	</header>
+	<main>
+	   <h2> Mes projets </h2>
+	   
+	   <article>
+	     
+	     <!--...-->
+	   </article>
+	   <!--...-->
+        </main>
+	<footer>
+	   <p> \_o&lt; coin coin &gt;o_/ </p>
+	</footer>
+   </body>
+</html>
